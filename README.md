@@ -1,3 +1,5 @@
+> **Note:** completed Kaggle competition coursework, no longer maintained. Kept for reference.
+
 # MaaS_Madrid Kaggle Competition 
 
 
